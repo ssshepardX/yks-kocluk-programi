@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YKS Koçluk 2026 — Sayısal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-icon">🎯</div>
+        <div class="logo-text">
+          <span class="logo-title">YKS<span class="neon-accent">2026</span></span>
+          <span class="logo-subtitle">Sayısal Koçluk</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-page="dashboard">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="#" class="nav-item" data-page="topics">
+          <span class="nav-icon">📚</span>
+          <span class="nav-label">Konu Takip</span>
+        </a>
+        <a href="#" class="nav-item" data-page="exam">
+          <span class="nav-icon">📝</span>
+          <span class="nav-label">Deneme Analizi</span>
+        </a>
+        <a href="#" class="nav-item" data-page="planner">
+          <span class="nav-icon">📅</span>
+          <span class="nav-label">Günlük Plan</span>
+        </a>
+        <a href="#" class="nav-item" data-page="timer">
+          <span class="nav-icon">⏱️</span>
+          <span class="nav-label">Zamanlayıcı</span>
+        </a>
+        <a href="#" class="nav-item" data-page="stats">
+          <span class="nav-icon">📈</span>
+          <span class="nav-label">İstatistikler</span>
+        </a>
+        <a href="#" class="nav-item" data-page="settings">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-label">Ayarlar</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="streak-badge" id="streakBadge">
+          <span class="streak-fire">🔥</span>
+          <span class="streak-count" id="streakCount">0</span>
+          <span class="streak-label">gün seri</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="content">
+      <!-- Pages rendered here by JavaScript -->
+    </main>
+  </div>
+
+  <!-- Chart.js -->
+  <script src="node_modules/chart.js/dist/chart.umd.min.js"></script>
+  
+  <!-- App Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/topics.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
