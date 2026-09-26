@@ -5,9 +5,9 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows)
 ![Electron](https://img.shields.io/badge/Electron-33-47848F?style=for-the-badge&logo=electron)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-![Status](https://img.shields.io/badge/YKS_2026-79_Gün_Kaldı-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/YKS-Sayısal_Koçluk-blue?style=for-the-badge)
 
-**79 günde TYT 50→65+ | AYT 15→40+ | İlk 200.000 hedefi**
+**TYT 50→65+ | AYT 15→40+ | İlk 200.000 hedefi**
 
 *Akıllı çalışma stratejisi ile net yükseltmeye odaklı masaüstü koçluk uygulaması*
 
